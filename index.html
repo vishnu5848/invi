@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Dinner Invitation</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 15px;
+            background: linear-gradient(135deg, #fde2e4, #fadadd);
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+
+        .card {
+            width: 100%;
+            max-width: 360px;
+            padding: 26px 22px;
+            border-radius: 22px;
+            text-align: center;
+
+            background: linear-gradient(270deg,
+                    #ffe5ec,
+                    #c8df76,
+                    #ffcad4,
+                    #8f8ab8,
+                    #ffe5ec);
+            background-size: 600% 600%;
+            animation: gradientMove 10s ease infinite, fadeIn 1.2s ease;
+
+            box-shadow:
+                0 20px 45px rgba(201, 24, 74, 0.25),
+                inset 0 0 0 1px rgba(255, 255, 255, 0.6);
+        }
+
+        h1 {
+            color: #c9184a;
+            margin-bottom: 8px;
+            font-size: 22px;
+        }
+
+        .subtitle {
+            font-size: 14px;
+            color: #6b2d3a;
+            margin-bottom: 18px;
+        }
+
+        p {
+            font-size: 14.5px;
+            color: #3b1f2b;
+            line-height: 1.6;
+            margin-bottom: 16px;
+        }
+
+        .details {
+            background: rgba(255, 255, 255, 0.5);
+            border-radius: 14px;
+            padding: 12px;
+            margin-bottom: 18px;
+            font-size: 13.5px;
+            color: #6a040f;
+        }
+
+        button {
+            background: linear-gradient(135deg, #c9184a, #ff4d6d);
+            color: #fff;
+            border: none;
+            padding: 12px 26px;
+            border-radius: 30px;
+            font-size: 14px;
+            cursor: pointer;
+            transition: 0.3s;
+            box-shadow: 0 8px 20px rgba(201, 24, 74, 0.35);
+        }
+
+        button:hover {
+            transform: scale(1.05);
+        }
+
+        .message {
+            margin-top: 18px;
+            font-size: 13.5px;
+            color: #2d6a4f;
+            display: none;
+            animation: fadeIn 0.8s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes gradientMove {
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+        <h1>🍽️ Dinner Invitation 🍷</h1>
+        <div class="subtitle">With love, warmth & respect</div>
+
+        <p>
+            Dear <strong>My Love</strong>,<br><br>
+            I would be truly happy if you could join me for a
+            peaceful and special dinner at my home.
+            Good food, soft conversations, and moments that feel just ours.
+        </p>
+
+        <div class="details">
+            🏠 <strong>Place:</strong> My Home<br>
+            🕯️ <strong>Time:</strong> Sunday Evening<br>
+            🍝 <strong>Menu:</strong> Made with love
+        </div>
+
+        <button onclick="showMessage()">Accept Dinner Invitation</button>
+
+        <div class="message" id="msg">
+            🌸 Thank you for saying yes.<br>
+            I’ll be waiting to welcome you with a smile and a warm dinner. 🌸
+        </div>
+    </div>
+
+    <script>
+        function showMessage() {
+            document.getElementById("msg").style.display = "block";
+        }
+    </script>
+
+</body>
+
+</html>
